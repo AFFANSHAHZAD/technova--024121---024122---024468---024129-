@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechNova Secure Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">TechNova Secure Solutions</div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#network">Network</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" type="button">Dark Mode</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h1>Digital Office in a Box</h1>
+      <p>
+        TechNova Secure Solutions delivers segmented office networks, Linux
+        infrastructure, container hosting, and endpoint security policies.
+      </p>
+    </section>
+
+    <section id="services" class="card">
+      <h2>Services</h2>
+      <div class="service-grid">
+        <article class="service-item">
+          <h3>Network &amp; VLSM Planning</h3>
+          <p>Subnetted LANs, star topologies, and reliable gateway routing.</p>
+        </article>
+        <article class="service-item">
+          <h3>Linux &amp; Containers</h3>
+          <p>Ubuntu servers, role-based directories, and Nginx deployments.</p>
+        </article>
+        <article class="service-item">
+          <h3>Security &amp; Audits</h3>
+          <p>Log triage, firewall rules, access controls, and backups.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="network" class="card">
+      <h2>VLSM IP Plan</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Group</th>
+              <th>Subnet</th>
+              <th>Gateway</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Staff (50)</td>
+              <td>192.168.20.0/26</td>
+              <td>192.168.20.1</td>
+            </tr>
+            <tr>
+              <td>Developers (25)</td>
+              <td>192.168.20.64/27</td>
+              <td>192.168.20.65</td>
+            </tr>
+            <tr>
+              <td>Guests (10)</td>
+              <td>192.168.20.96/28</td>
+              <td>192.168.20.97</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact Us</h2>
+      <form id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Full name" />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="name@company.com" />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Project details"></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+        <p id="form-feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year"></span> TechNova Secure Solutions</span>
+      <span id="live-clock"></span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
